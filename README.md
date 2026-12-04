@@ -1,40 +1,36 @@
 # Smart Library Management System
 
-A web-based application developed to make library management easier, faster, and more efficient.
+A web-based application designed to make library management easier, faster, and more efficient.
 
 ## About the Project
 
-The Smart Library Management System provides a digital platform for administrators, librarians, students, and teachers to manage books and access library services. It combines essential library operations with advanced digital features.
+The Smart Library Management System is a digital platform that helps administrators, librarians, students, and teachers manage library activities. It combines essential library operations with advanced digital features.
 
 ## Features
 
-- User login with role-based access.
+- Role-based user login and dashboards.
 - Add, update, delete, and search books.
 - Manage book issuing, returns, and renewals.
 - Track book availability and overdue fines.
-- Student and teacher dashboards.
-- Library notifications and reports.
-- Manage book reservations.
+- Book reservations and library notifications.
+- Reports and book management.
 
 ## Advanced Features
 
-- **AI Library Assistant:** Helps users find books and get library information.
-- **Digital ID Cards:** Generates digital ID cards with QR codes.
-- **QR and Barcode Scanning:** Helps identify and manage books.
-- **Smart Shelf Audit:** Detects misplaced books.
-- **Reading Room Booking:** Check and reserve available seats.
-- **Syllabus Hub:** Find recommended books by semester.
-- **No-Dues Certificate:** Generate library clearance certificates in PDF format.
-- **UPI Payment Interface:** Provides a QR-based fine payment interface.
-- **Book Wishlist and Reviews:** Suggest books and share feedback.
-- **Command Palette:** Quick access to application features using `Ctrl + K`.
-- **Theme Settings:** Switch between light and dark modes.
+- **AI Library Assistant:** Helps users find books and library information.
+- **Digital ID Cards:** Generates ID cards with QR codes.
+- **QR and Barcode Scanning:** Simplifies book identification.
+- **Smart Shelf Audit:** Helps identify misplaced books.
+- **Reading Room Booking:** Allows users to reserve seats.
+- **Syllabus Hub:** Provides semester-wise book recommendations.
+- **No-Dues Certificate:** Generates PDF certificates.
+- **UPI Payment Interface:** Provides QR-based fine payment.
+- **Wishlist and Reviews:** Supports book suggestions and feedback.
+- **Theme Settings:** Supports light and dark modes.
 
 ## Technologies Used
 
-- HTML
-- CSS
-- JavaScript
+- HTML, CSS, JavaScript
 - Firebase Authentication
 - Firebase Firestore
 - Chart.js
@@ -47,56 +43,29 @@ The Smart Library Management System provides a digital platform for administrato
 
 ```text
 Smart-Library-Management-System/
-|
-|-- index.html
-|-- style.css
-|-- script.js
-|-- smart-features.js
-|-- firebase-config.js
-|-- firebase-bridge.js
-|-- V24_SETUP.txt
-|-- start_smart_library.bat
+├── index.html
+├── style.css
+├── script.js
+├── smart-features.js
+├── firebase-config.js
+├── firebase-bridge.js
+└── README.md
 ```
-
-### File Description
-
-- `index.html` - Main application page.
-- `style.css` - Application design and styling.
-- `script.js` - Core application functionality.
-- `smart-features.js` - Advanced library features.
-- `firebase-config.js` - Firebase configuration.
-- `firebase-bridge.js` - Firebase integration.
-- `V24_SETUP.txt` - Setup instructions.
-- `start_smart_library.bat` - Application startup script.
 
 ## How to Run
 
-1. Clone or download this repository.
-2. Open the project folder in Visual Studio Code.
-3. Configure your Firebase credentials.
-4. Run the application using Live Server.
-5. Open the local application URL in your browser.
+1. Clone or download the repository.
+2. Open the project in Visual Studio Code.
+3. Configure Firebase settings.
+4. Run using Live Server.
+5. Open the application in your browser.
 
 ## Project Objective
 
-To develop a modern digital library system that reduces manual work, improves book management, and provides easy access to library services through technology.
-
-## Future Enhancements
-
-- Improved mobile accessibility.
-- Advanced analytics and reporting.
-- Enhanced security and automation.
-- Additional digital library services.
-
-## Demo Admin Login
-
-The following credentials are provided for demonstration and testing purposes.
-
-- **Email:** admin@university.edu
-- **Password:** admin123
-
-**Note:** These are sample credentials intended only for this academic demonstration project.
+To develop a modern digital library system that reduces manual work, improves book management, and provides easy access to library services.
 
 ## Live Demo
 
-https://nandakishor-mnks.github.io/Smart-Library-System/
+[Smart Library Management System](https://nandakishor-mnks.github.io/Smart-Library-System/)
+
+**Note:** This project is developed for academic demonstration purposes. Ensure Firebase configuration and access permissions are properly secured before deployment.
