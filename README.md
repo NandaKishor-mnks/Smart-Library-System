@@ -60,6 +60,12 @@ Smart-Library-Management-System/
 4. Run using Live Server.
 5. Open the application in your browser.
 
+## Demo Admin Login
+The following credentials are provided for demonstration and testing purposes.
+- Email: admin@university.edu
+- Password: admin123
+Note: These are sample credentials intended only for this academic demonstration project.
+
 ## Project Objective
 
 To develop a modern digital library system that reduces manual work, improves book management, and provides easy access to library services.
