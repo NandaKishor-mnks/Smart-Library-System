@@ -1,6 +1,6 @@
 // Firebase connection for Smart Library
 const firebaseConfig = {
-  apiKey: "AIzaSyDBWm8UIBWDVvqE4hOcSyyaDD9Wa5VVlBg",
+  apiKey: "AIzaSyBnskA0OeAG5sQgt-vTKOEHxY3Xv1u4B4s",
   authDomain: "smart-library-cb978.firebaseapp.com",
   projectId: "smart-library-cb978",
   storageBucket: "smart-library-cb978.firebasestorage.app",
